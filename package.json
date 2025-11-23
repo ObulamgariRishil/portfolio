@@ -1,0 +1,14 @@
+{
+  "name": "rishil-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio for Rishil - 9th grade student, programmer, gamer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2",
+    "nodemailer": "^6.9.4"
+  }
+}

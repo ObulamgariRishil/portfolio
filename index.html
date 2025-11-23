@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rishil's Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="bg-geometric"></div>
+  <header class="hero">
+    <div class="hero-content">
+      <h1 class="glitch neon">Hi, I'm Rishil</h1>
+      <p class="subtitle">I love Programming, Game Development & playing Games</p>
+      <div class="cta-buttons">
+        <a href="#projects" class="btn btn-cyan">View My Projects</a>
+        <a href="#contact" class="btn btn-orange">Contact Me</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="about" class="about fade-in-section">
+      <h2>About Me</h2>
+      <div class="about-cards">
+        <div class="card">9th grade student in FIITJEE World School</div>
+        <div class="card">Passionate about game dev</div>
+        <div class="card">Preparing for IIT-JEE</div>
+        <div class="card">Loves building games and learning new tech</div>
+      </div>
+    </section>
+    <section id="projects" class="projects fade-in-section">
+      <h2>Projects</h2>
+      <div class="project-cards">
+        <div class="project-card" data-project="epsilon-iv">
+          <img src="assets/epsilon-iv.jpg" alt="Epsilon-IV">
+          <h3>Epsilon-IV</h3>
+          <a href="https://jeffrobot.itch.io/epsilon-iv" target="_blank" class="btn btn-cyan">Play</a>
+        </div>
+        <div class="project-card" data-project="flappuccino">
+          <img src="assets/flappuccino.jpg" alt="Flappuccino">
+          <h3>Flappuccino</h3>
+          <a href="https://thatryguy.itch.io/flappuccino" target="_blank" class="btn btn-cyan">Play</a>
+        </div>
+        <div class="project-card" data-project="inventors-final-words">
+          <img src="assets/inventors-final-words.jpg" alt="Inventor’s Final Words">
+          <h3>Inventor’s Final Words</h3>
+          <a href="https://metokaro.itch.io/inventors-final-words" target="_blank" class="btn btn-cyan">Play</a>
+        </div>
+      </div>
+      <a href="https://thatryguy.itch.io/" target="_blank" class="btn btn-orange all-projects">All Projects</a>
+      <!-- Modal for project info -->
+      <div class="modal" id="project-modal">
+        <div class="modal-content">
+          <button class="modal-close" id="modal-close">&times;</button>
+          <div id="modal-body"></div>
+        </div>
+      </div>
+    </section>
+    <section id="skills" class="skills fade-in-section">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card glow"><span class="icon">&#128187;</span>Python</div>
+        <div class="skill-card glow"><span class="icon">&#128187;</span>JavaScript</div>
+        <div class="skill-card glow"><span class="icon">&#128187;</span>HTML</div>
+        <div class="skill-card glow"><span class="icon">&#128187;</span>CSS</div>
+        <div class="skill-card glow"><span class="icon">&#128187;</span>Lua</div>
+        <div class="skill-card glow"><span class="icon">&#128187;</span>C# basics</div>
+        <div class="skill-card glow"><span class="icon">&#128187;</span>Pygame</div>
+        <div class="skill-card glow"><span class="icon">&#128187;</span>Unity basics</div>
+        <div class="skill-card glow"><span class="icon">&#128187;</span>Roblox scripting</div>
+        <div class="skill-card glow"><span class="icon">&#128161;</span>Logic & Math</div>
+        <div class="skill-card glow"><span class="icon">&#128218;</span>IIT-JEE Subjects</div>
+        <div class="skill-card glow"><span class="icon">&#127918;</span>Game Dev</div>
+      </div>
+    </section>
+    <section id="contact" class="contact fade-in-section">
+      <h2>Contact</h2>
+      <form id="contact-form" method="POST" action="/api/contact">
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn btn-cyan">Send</button>
+      </form>
+      <div class="contact-links">
+        <a href="https://github.com/" target="_blank" class="btn btn-cyan glow">GitHub</a>
+        <a href="https://thatryguy.itch.io/" target="_blank" class="btn btn-orange glow">Itch.io</a>
+        <a href="https://discord.com/users/that_ryguy" target="_blank" class="btn btn-cyan glow">Discord: that_ryguy</a>
+      </div>
+      <div class="contact-info">
+        <p style="margin-top:1.2rem;color:var(--accent-cyan);font-size:1.1rem;text-shadow:0 0 8px var(--accent-cyan);">Email: <b>rishilgamez@gmail.com</b></p>
+        <p style="color:var(--accent-orange);font-size:1.1rem;text-shadow:0 0 8px var(--accent-orange);">Discord: <b>that_ryguy</b></p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Rishil. Made with &lt;3</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
